@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.text{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+}
+
+
+.nav{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-left: 50px;
+
+}
+
+.hi{
+    color: white;
+}
+
+.main-1{
+    background-color: rgb(255, 255, 255);
+    box-shadow: 5px 5px 5px 5px rgb(154, 154, 154);
+    width: 500px;
+    height: 600px;
+    border: none;
+    border-radius: 30px;
+    margin: 0 auto;
+}
+
+.text-2{
+    color:  Blue;
+    font-size: 30px;
+    font-family: "Urbanist";
+    margin-left: 130px;
+}
+
+.text-3{
+    font-family: "Urbanist";
+    color: rgb(219, 219, 219);
+    margin-left: 130px;
+}
+.yulduzcha{
+    margin-left: 70px;
+}
+
+.kotta-img{
+    margin-left: 160px;
+}
+
+.main-img{
+    margin-left: 350px;
+    margin-top: 30px;
+}
+
+.btn{
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(112, 112, 112);
+    color: rgb(255, 255, 255);
+    font-family: "Urbanist";
+    align-items: center;
+    margin-top: 12px;
+}
+
+.qwerty{
+    color: white;
+}
